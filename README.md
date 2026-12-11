@@ -1,0 +1,57 @@
+# Collections Copilot
+
+A collections analyst that reads a messy accounts-receivable document pile once and keeps
+what it learned, so the second question costs almost nothing.
+
+Built on [Irys Stateful Swarms](https://github.com/dl1683/irys-stateful-swarms) (MIT). The
+swarm reads invoices, purchase orders, goods receipt notes, remittance advices and customer
+emails, writes typed findings to a persistent blackboard with source provenance, and answers
+from that state instead of re-reading the folder every time.
+
+## The problem
+
+A finance team chasing receivables works from six documents that disagree with each other.
+The invoice says 25 units, the delivery note says 20 arrived, the remittance advice quotes
+the wrong invoice number, and the customer's email disputes a price without naming the line.
+Chasing that by hand means re-reading the same PDFs every week and still missing the
+customer who quietly part-paid.
+
+## What this does
+
+Given one folder of documents for a period, it produces:
+
+1. `collections-brief.md` - a customer-level brief: what is owed, what is disputed and why,
+   ranked by cash recoverable now, with the document that proves each number.
+2. `worklist.json` - the same thing machine-readable, one entry per invoice.
+
+Every number carries the document it came from. Anything the documents cannot settle is
+listed as an open question, not guessed.
+
+## Layout
+
+```
+task_packs/ar-collections/
+  task.json            the task the swarm runs
+  source_documents/    59 synthetic documents (invoices, POs, GRNs, remittances, emails)
+  ground_truth.json    the answer key, generated with the corpus
+tools/
+  make_corpus.py       regenerates the synthetic corpus and answer key (deterministic)
+  score.py             scores a worklist against the answer key
+```
+
+The corpus is entirely synthetic: invented company names, amounts and people. No client,
+employer or personal documents are used.
+
+## Running it
+
+```bash
+pip install -e .                      # from the upstream repo, or use this repo as a fork
+export GEMINI_API_KEY=...             # any provider key the swarm supports
+python -m src.cli run task_packs/ar-collections --output-dir results/
+python tools/score.py results/ar-collections/worklist.json
+```
+
+## Licence
+
+MIT. See LICENSE. Stateful Swarms is MIT and by the Irys team; this repo adds the
+accounts-receivable task pack, the synthetic corpus and the scoring harness.

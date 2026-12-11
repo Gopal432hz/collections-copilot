@@ -1,0 +1,17 @@
+{
+  "title": "Collections Copilot - Accounts Receivable Recovery Worklist",
+  "instructions": "You are the accounts receivable analyst for the seller in these documents. The folder holds tax invoices, purchase orders, goods receipt notes, remittance advices and customer emails for one quarter. Build the collections picture from the documents alone. Do not assume a payment happened because an invoice is old, and do not treat a customer email as proof of payment. For every invoice: state the invoice total, how much has actually been received, what is still outstanding, whether any part is disputed and on what grounds, which document proves each number, and what the next action should be. Then produce a customer-level worklist ranked by money recoverable now, with the evidence for each claim and a short draft follow-up message per customer. Flag anything the documents cannot settle as an open question instead of guessing.",
+  "work_type": "analyze",
+  "deliverables": [
+    {
+      "type": "memo",
+      "file_name": "collections-brief.md",
+      "description": "Customer-level collections brief: what is owed, what is disputed and why, ranked by recoverable cash, with evidence and next action per customer."
+    },
+    {
+      "type": "data",
+      "file_name": "worklist.json",
+      "description": "Machine-readable worklist: one entry per invoice with total, received, outstanding, disputed amount, dispute reason, evidence document names, days overdue and priority."
+    }
+  ]
+}
