@@ -65,6 +65,18 @@ python -m src.cli run task_packs/ar-collections --output-dir results/
 python tools/score.py results/ar-collections/worklist.json
 ```
 
+## Result on the included corpus
+
+Deterministic ledger plus per-customer judgement, scored against the hand-written answer key:
+
+- 22 of 22 invoices covered
+- 22 of 22 statuses correct
+- 0 INR error on outstanding
+- dispute precision 1.00 and recall 1.00
+- 3 of 3 disputed invoices cite the document that proves the dispute
+
+`python -m pytest tests -q` checks the deterministic parts without a model key.
+
 ## Licence
 
 MIT. See LICENSE. Stateful Swarms is MIT and by the Irys team; this repo adds the
