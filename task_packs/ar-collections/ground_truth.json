@@ -193,21 +193,21 @@
       "due_date": "2026-10-14",
       "terms_days": 45,
       "total": 245440.0,
-      "paid": 245440.0,
+      "paid": 0.0,
       "dispute_amount": 0.0,
       "dispute_kind": null,
-      "reason": "Customer says paid 30 Sep by RTGS; no remittance advice in the file",
+      "reason": "Customer claims payment on 30 Sep; no remittance advice or bank record in the documents, so it is unverified",
       "evidence": [
         "INV-2026-0109.md",
         "PO-7712.md",
         "EML-03.md"
       ],
       "unverified_payment": true,
-      "outstanding": 0.0,
-      "status": "paid",
+      "outstanding": 245440.0,
+      "status": "open",
       "days_overdue": 58,
-      "priority": "closed",
-      "recoverable_now": 0.0
+      "priority": "high",
+      "recoverable_now": 245440.0
     },
     {
       "invoice": "INV-2026-0110",
@@ -505,10 +505,10 @@
   ],
   "totals": {
     "invoiced": 3443948.0,
-    "received": 997725.0,
-    "outstanding": 2446223.0,
+    "received": 752285.0,
+    "outstanding": 2691663.0,
     "disputed": 32641.0,
-    "recoverable_now": 2413582.0
+    "recoverable_now": 2659022.0
   },
   "open_questions": [
     "INV-2026-0109: customer claims payment on 30 Sep; no remittance advice in the file, so it cannot be confirmed from documents alone.",

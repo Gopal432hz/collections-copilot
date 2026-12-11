@@ -42,6 +42,20 @@ tools/
 The corpus is entirely synthetic: invented company names, amounts and people. No client,
 employer or personal documents are used.
 
+## How the run is assembled
+
+The swarm reads documents in batches (six of ten here) and writes typed findings. Two
+deterministic steps sit on top, so the numbers never depend on a model's arithmetic:
+
+1. `tools/extract_ledger.py` parses the invoices, remittance advices and goods receipt notes
+   directly: invoice totals, what each advice says was paid and against which invoice, and
+   where a receipt note shows a short delivery. No model involved.
+2. Per-customer judgement calls read that ledger plus the swarm's findings and decide only
+   what needs judgement: is part of it disputed, why, what to do next, how urgent.
+
+`tools/build_brief.py` turns the worklist into the brief. `tools/score.py` scores the
+worklist against the answer key.
+
 ## Running it
 
 ```bash
