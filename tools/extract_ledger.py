@@ -30,8 +30,10 @@ def parse_invoice(text: str, name: str) -> dict:
     lines = {}
     for m in re.finditer(r"\|\s*\d+\s*\|\s*([^|]+?)\s*\|\s*(\d+)\s*\|\s*([\d,.]+)\s*\|", text):
         lines[m.group(1).strip()] = {"qty": int(m.group(2)), "rate": money(m.group(3))}
-    return {"invoice": name, "customer": buyer, "due_date": due,
-            "total": money(total), "lines": lines, "evidence": [name + ".md"]}
+    po = re.search(r"\*\*Buyer PO reference:\*\*\s*(\S+)", text)
+    ev = [name + ".md"] + ([po.group(1) + ".md"] if po else [])
+    return {"invoice": name, "customer": buyer, "due_date": due, "po": po.group(1) if po else None,
+            "total": money(total), "lines": lines, "evidence": ev}
 
 
 def parse_remittance(text: str, name: str) -> dict:
@@ -81,6 +83,12 @@ def build(corpus: Path) -> dict:
             if short > 0 and line:
                 inv["short_delivery_value"] = round(
                     inv["short_delivery_value"] + short * line["rate"] * 1.18, 2)
+
+    for f in sorted(corpus.glob("EML-*.md")):
+        text = f.read_text(encoding="utf-8")
+        for inv_no, inv in invoices.items():
+            if inv_no in text and f"{f.stem}.md" not in inv["evidence"]:
+                inv["evidence"].append(f"{f.stem}.md")
 
     for inv in invoices.values():
         inv["outstanding"] = round(inv["total"] - inv["received"], 2)

@@ -12,7 +12,7 @@ learned, and gives you a worklist: who owes what, what is genuinely held up and 
 document proves each number, and what to do next.
 
 On a synthetic quarter of 59 documents and 22 invoices, it found 26.9 lakh outstanding across
-12 customers, separated the 5.96 lakh that is actually in dispute from the 20.9 lakh that is
+12 customers, separated the 39,703 that is actually held up in disputes from the 26.5 lakh that is
 just unpaid, and got every outstanding figure right against an answer key I wrote by hand.
 
 Two things I care about more than the demo:
