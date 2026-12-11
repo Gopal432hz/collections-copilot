@@ -1,0 +1,675 @@
+[strategy] This task requires a hybrid extraction, financial calculation, document reconciliation, issue-flagging, and drafting approach. The framework relies on strict document-based verification where payment is recognized only upon proof of remittance/bank receipt, never customer claims or invoice age. Every invoice will be reconciled across POs, GRNs, Remittance Advices, and Emails to
+[strategy] COMPLETENESS CRITERION: Every tax invoice in the batch has a complete line-item breakdown stating invoice total, verified amount received, outstanding balance, and disputed portion.
+[strategy] COMPLETENESS CRITERION: No email statement or invoice age is treated as proof of payment; all credited payments are tied directly to remittance/bank documentation.
+[strategy] COMPLETENESS CRITERION: Every dispute is categorized with specific grounds (e.g., shortage, damaged delivery, pricing mismatch) and backed by document references.
+[strategy] COMPLETENESS CRITERION: A unified customer-level worklist is generated and ranked in descending order of immediate recoverable cash.
+[strategy] COMPLETENESS CRITERION: A concise, professional draft follow-up email/letter is provided for every customer account.
+[strategy] COMPLETENESS CRITERION: All unverified claims, missing remittance documents, or unconfirmed bank transfers are explicitly flagged in an 'Open Questions' section.
+[observation] Email received from M. Sundaram representing Cauvery Textiles.
+[observation] Email date is 2026-11-12.
+[observation] Email subject is Re: INV-2026-0106.
+[observation] Cauvery Textiles received only 20 pulleys against the 25 billed on invoice INV-2026-0106.
+[observation] Cauvery Textiles Goods Receipt Note GRN-3301 shows 20 pulleys received.
+[observation] Cauvery Textiles requested a credit note to be raised for the 5 short-shipped pulleys before releasing payment for invoice INV-2026-0106.
+[observation] Email sender is Farah Sheikh representing Deccan Polymers
+[observation] Email date is 2026-11-20
+[observation] Email subject is Re: INV-2026-0108
+[observation] Invoice INV-2026-0108 is billed at 1450 per bag
+[observation] Purchase order PO-2255 was confirmed at 1380 per bag
+[observation] Deccan Polymers states they will pay at the PO rate of 1380 per bag
+[observation] Deccan Polymers requested a revised invoice or a credit note for the difference between the billed rate (1450) and PO rate (1380)
+[calculation] Pricing discrepancy exists on invoice INV-2026-0108 of 70 per bag between the invoice rate and PO-2255 rate
+[observation] Email EML-03 is from Anil Joshi representing Everest Electricals.
+[observation] Email EML-03 is dated 2026-10-02.
+[observation] The subject line of Email EML-03 is Payment status INV-2026-0109.
+[observation] Everest Electricals claims to have paid invoice INV-2026-0109 in full.
+[observation] The payment for invoice INV-2026-0109 was allegedly made on 30 September 2026.
+[observation] Everest Electricals requests Northwind Industrial Supplies Pvt Ltd to check their books regarding the payment of invoice INV-2026-0109.
+[observation] The remittance for invoice INV-2026-0109 reportedly went through HDFC RTGS according to Anil Joshi.
+[observation] Invoice identifier referenced in the email is INV-2026-0109.
+[observation] Sender name is Anil Joshi.
+[observation] Sender company name is Everest Electricals.
+[observation] Bank payment method cited is HDFC RTGS.
+[observation] Email EML-04 received from S. Balaji, Jaya Engineering.
+[observation] Sender name is S. Balaji representing Jaya Engineering.
+[observation] Date of email EML-04 is 2026-12-01.
+[observation] Subject of email EML-04 is Re: INV-2026-0119.
+[observation] Part payment of 50,000 released against invoice INV-2026-0119 on 2 December (2026-12-02).
+[observation] Balance payment for invoice INV-2026-0119 is conditioned upon receipt of bearing test certificates.
+[analysis] Customer Jaya Engineering is withholding balance payment of INV-2026-0119 pending bearing test certificates.
+[observation] Email received from Tenzin Dorje representing Himalaya Hardware on Date 2026-11-28.
+[observation] Email Subject line is Damaged stock - INV-2026-0116.
+[observation] 12 cartons of tower bolts arrived with bent threads according to customer statement in Email EML-05.
+[observation] Himalaya Hardware is holding 15,000 of the invoice value of INV-2026-0116 until team inspection.
+[observation] The rest of invoice INV-2026-0116 is cleared for payment according to Himalaya Hardware.
+[observation] Email sender is Priya Nair representing Falcon Fabricators
+[observation] Email date is 2026-12-08
+[observation] Email subject is Old balance
+[observation] Falcon Fabricators accounts team has no record of receiving invoice INV-2026-0111
+[observation] Falcon Fabricators requested to resend invoice INV-2026-0111 along with the e-way bill
+[observation] Falcon Fabricators stated they are not disputing the amount for invoice INV-2026-0111
+[observation] Document title is Goods Receipt Note GRN-3301.
+[observation] Receiver of the goods is Cauvery Textiles.
+[observation] Date of Goods Receipt Note GRN-3301 is 2026-09-06.
+[observation] Goods Receipt Note GRN-3301 is issued against Purchase Order PO-3344.
+[observation] Goods Receipt Note GRN-3301 is linked against invoice INV-2026-0106.
+[observation] Ordered quantity for item Drive belt B-58 is 40.
+[observation] Received quantity for item Drive belt B-58 is 40.
+[observation] Ordered quantity for item Pulley 4in is 25.
+[observation] Received quantity for item Pulley 4in is 20.
+[observation] Short receipt of Pulley 4in (ordered 25, received 20) must be settled by credit note from the supplier.
+[observation] Document title is Goods Receipt Note GRN-3302.
+[observation] Goods received by buyer Deccan Polymers on 2026-09-27.
+[observation] Goods receipt note references purchase order PO-2210.
+[observation] Goods receipt note references invoice INV-2026-0107.
+[observation] Item ordered in GRN-3302: HDPE granules 25kg, ordered quantity 200.
+[observation] Item received in GRN-3302: HDPE granules 25kg, received quantity 200.
+[observation] Annotation on GRN-3302: Short receipt must be settled by credit note from the supplier.
+[observation] Goods Receipt Note document identifier is GRN-3303.
+[observation] Goods were received by buyer Himalaya Hardware.
+[observation] Goods receipt date is 2026-10-12.
+[observation] The goods receipt note references Purchase Order PO-1955.
+[observation] The goods receipt note references Tax Invoice INV-2026-0116.
+[observation] Item 1 ordered quantity for Tower bolt 6in is 1500 units.
+[observation] Item 1 received quantity for Tower bolt 6in is 1500 units.
+[observation] Short receipt must be settled by credit note from the supplier.
+[observation] Tax Invoice identifier is INV-2026-0101.
+[observation] Seller is Northwind Industrial Supplies Pvt Ltd located at Plot 14, Peenya Industrial Area, Bengaluru 560058, Karnataka, India with GSTIN 29AABCN1234M1Z5 and email accounts@northwind-supplies.example.
+[observation] Buyer is Apex Auto Components with buyer contact Ravi Menon.
+[observation] Invoice date is 2026-08-12.
+[observation] Due date is 2026-09-26 with payment terms of 45 days.
+[observation] Buyer PO reference is PO-4411.
+[observation] Line item 1: Hex bolt M10x60 zinc, quantity 5000, rate 12.50 INR, amount 62,500.00 INR.
+[observation] Line item 2: Hex nut M10 zinc, quantity 5000, rate 4.20 INR, amount 21,000.00 INR.
+[observation] Subtotal amount is 83,500.00 INR.
+[observation] GST @ 18% is 15,030.00 INR.
+[observation] Total invoice gross amount is 98,530.00 INR.
+[observation] Payment instructions specify NEFT/RTGS to Northwind Industrial Supplies Pvt Ltd, HDFC Bank, Peenya branch, A/c 50100234567, IFSC HDFC0001234.
+[calculation] Verified amount received for invoice INV-2026-0101 based on remittance or bank proof from documents alone is 0.00 INR.
+[calculation] Exact remaining outstanding balance for invoice INV-2026-0101 is 98,530.00 INR.
+[observation] There are no actively disputed line items reported in the text of INV-2026-0101.
+[observation] Document substantiating the financial figures is Tax Invoice INV-2026-0101.
+[analysis] Next action for Apex Auto Components account regarding INV-2026-0101 is to monitor the due date of 2026-09-26 and issue a pre-due reminder or follow up if payment is not received post-due.
+[analysis] Draft follow-up message to Apex Auto Components (Attn: Ravi Menon): Dear Ravi, This is a friendly reminder that Invoice INV-2026-0101 for INR 98,530.00 referencing PO-4411 is due on 2026-09-26. Please remit via NEFT/RTGS to HDFC Bank A/c 50100234567 and share the remittance advice.
+[analysis] Open questions for INV-2026-0101: Whether the buyer has processed payment ahead of the 2026-09-26 due date or if any goods receipt note (GRN) discrepancy exists across other documents.
+[analysis] Customer-level ranking for Apex Auto Components places this invoice as part of the total collectible portfolio once due.
+[observation] Invoice number INV-2026-0101 issued by Northwind Industrial Supplies Pvt Ltd to Apex Auto Components.
+[observation] Seller is Northwind Industrial Supplies Pvt Ltd, located at Plot 14, Peenya Industrial Area, Bengaluru 560058, Karnataka, India, with GSTIN 29AABCN1234M1Z5 and email accounts@northwind-supplies.example.
+[observation] Buyer is Apex Auto Components, with buyer contact Ravi Menon and buyer PO reference PO-4411.
+[observation] Invoice date for INV-2026-0101 is 2026-08-12.
+[observation] Due date for INV-2026-0101 is 2026-09-26 with payment terms of 45 days.
+[observation] Line item 1 of INV-2026-0101 is Hex bolt M10x60 zinc, quantity 5000, rate INR 12.50, amount INR 62,500.00.
+[observation] Line item 2 of INV-2026-0101 is Hex nut M10 zinc, quantity 5000, rate INR 4.20, amount INR 21,000.00.
+[calculation] Subtotal for INV-2026-0101 is INR 83,500.00, calculated as INR 62,500.00 + INR 21,000.00.
+[calculation] GST at 18% for INV-2026-0101 is INR 15,030.00, calculated as 18% of INR 83,500.00.
+[calculation] Gross invoice total for INV-2026-0101 is INR 98,530.00, calculated as Subtotal INR 83,500.00 + GST INR 15,030.00.
+[observation] Payment instructions for INV-2026-0101 specify NEFT/RTGS to Northwind Industrial Supplies Pvt Ltd, HDFC Bank, Peenya branch, A/c 50100234567, IFSC HDFC0001234.
+[gap] No linked Goods Receipt Notes (GRN), remittance advices, or customer emails were found in batch_01/source_documents for INV-2026-0101 to verify receipt or identify disputes.
+[analysis] Invoice Reconciliation Record for INV-2026-0101: invoice_number='INV-2026-0101'; customer_name='Apex Auto Components'; invoice_total='INR 98,530.00'; proven_amount_received='INR 0.00'; outstanding_balance='INR 98,530.00'; disputed_amount='INR 0.00'; dispute_grounds='None proven'; supporting_doc_references='INV-2026-0101.md'. Relationships: linked_grn_numbers=null, linked_remitt
+[strategy] Customer-level worklist entry for Apex Auto Components: Invoice INV-2026-0101 totaling INR 98,530.00 is outstanding. Due date is 2026-09-26. Since the due date has not passed or payment proof is absent, next action is to monitor accounts or issue a polite reminder closer to or upon maturity.
+[observation] Goods Receipt Note GRN-3301 records receipt by Cauvery Textiles on 2026-09-06 against PO-3344 and invoice INV-2026-0106, showing 40 units of Drive belt B-58 ordered and received, but 25 units of Pulley 4in ordered and only 20 received (short 5 units).
+[observation] Goods Receipt Note GRN-3302 records receipt by Deccan Polymers on 2026-09-27 against PO-2210 and invoice INV-2026-0107, showing 200 units of HDPE granules 25kg ordered and received with no quantity discrepancy.
+[observation] Goods Receipt Note GRN-3303 records receipt by Himalaya Hardware on 2026-10-12 against PO-1955 and invoice INV-2026-0116, showing 1500 units of Tower bolt 6in ordered and received with no quantity discrepancy.
+[analysis] Cauvery Textiles (M. Sundaram) reported receiving only 20 pulleys against 25 billed on INV-2026-0106, referencing GRN-3301, and requested a credit note for the 5 pulleys before releasing payment.
+[analysis] Deccan Polymers (Farah Sheikh) stated that INV-2026-0108 is billed at 1450 per bag whereas PO-2255 was confirmed at 1380 per bag, and indicated they will pay at the PO rate requesting a revised invoice or credit note.
+[analysis] Everest Electricals (Anil Joshi) claimed full payment of INV-2026-0109 was made on 30 September via HDFC RTGS.
+[analysis] Jaya Engineering (S. Balaji) stated a part payment of 50,000 was released against INV-2026-0119 on 2 December, with the balance conditioned on receiving bearing test certificates.
+[analysis] Himalaya Hardware (Tenzin Dorje) reported 12 cartons of tower bolts arrived with bent threads on INV-2026-0116, holding 15,000 pending inspection while clearing the rest for payment.
+[analysis] Falcon Fabricators (Priya Nair) stated their accounts team has no record of receiving INV-2026-0111 and requested it be resent with the e-way bill, confirming no dispute on the amount itself.
+[analysis] Invoice Reconciliation for INV-2026-0101 (Apex Auto Components): Billed total is INR 98,530.00 (Subtotal: 83,500.00, GST 18%: 15,030.00) under PO-4411. Verified proven amount received is INR 0.00 due to absence of any bank statement or remittance advice document. Total outstanding balance is INR 98,530.00 with INR 0.00 disputed balance. The invoice reached its 45-day credit ter
+[analysis] Invoice Reconciliation & Short-Shipment Dispute for INV-2026-0106 (Cauvery Textiles): Billed against PO-3344. GRN-3301 confirms receipt of 40 Drive Belts B-58 (100% fulfilled) but only 20 Pulley 4in received against 25 billed. EML-01 confirms customer holding payment pending credit note. Per strict proof rules, verified received amount is INR 0.00 (no remittance advice present)
+[analysis] Invoice Reconciliation for INV-2026-0107 & Pricing Dispute on INV-2026-0108 (Deccan Polymers): GRN-3302 validates full physical receipt of 200 bags of HDPE granules 25kg under PO-2210 for INV-2026-0107. However, EML-02 highlights a commercial dispute on INV-2026-0108: billed at INR 1,450/bag vs. confirmed PO-2255 rate of INR 1,380/bag (a pricing discrepancy of INR 70/bag plus G
+[analysis] Payment Verification Deficit on INV-2026-0109 (Everest Electricals): In EML-03, customer claims full payment was made on 2026-09-30 via HDFC RTGS. Applying strict document verification, customer email statements cannot be accepted as proof of payment without a bank receipt, bank statement entry, or formal remittance advice. Until bank credit is verified, verified received amoun
+[analysis] Invoice Reconciliation for INV-2026-0116 (Himalaya Hardware): GRN-3303 confirms 1,500 Tower Bolts 6in received on 2026-10-12 under PO-1955. EML-05 reports 12 cartons arrived with bent threads, leading customer to withhold INR 15,000.00 pending technical inspection. Verified cash received is INR 0.00 (no remittance advice attached). Disputed amount is INR 15,000.00 on quality/da
+[analysis] Invoice Delivery Failure on INV-2026-0111 (Falcon Fabricators): EML-06 reveals Falcon Fabricators has no internal record of receiving INV-2026-0111 and requests immediate resend of the tax invoice and e-way bill. Customer explicitly states there is no commercial dispute. Verified amount received is INR 0.00. Immediate collectible potential is 100% of invoice total once document
+[analysis] Conditional Payment & Technical Certificate Hold on INV-2026-0119 (Jaya Engineering): EML-04 reports part payment of INR 50,000.00 released on 2026-12-02, while withholding balance payment pending receipt of bearing test certificates. Under strict document rules, the INR 50,000.00 cannot be credited as proven received without a bank remittance slip, leaving the full balance out
+[calculation] Deccan Polymers Rate Discrepancy & Exposure Calculation (INV-2026-0108): Billed rate = INR 1,450.00/bag; Confirmed PO-2255 rate = INR 1,380.00/bag. Unit price delta = INR 70.00/bag. For an order quantity of N bags, the total base commercial dispute is N * INR 70.00, plus applicable GST @ 18% (N * INR 12.60/bag), requiring a credit note adjustment of N * INR 82.60 inclusive of t
+[gap] Open Questions & Missing Verification Proofs Across Quarterly Accounts: 1) Everest Electricals (INV-2026-0109): No bank statement or RTGS credit advice present to confirm customer claim of payment on 2026-09-30. 2) Jaya Engineering (INV-2026-0119): Missing bank transaction proof for the claimed INR 50,000.00 part payment. 3) Falcon Fabricators (INV-2026-0111): Missing proof of 
+[strategy] Prioritized Customer-Level Worklist (Ranked by Immediate Money Recoverable Now): 1. Falcon Fabricators: Recoverable immediately upon resending INV-2026-0111 and e-way bill (undisputed). 2. Apex Auto Components: Recoverable now (INV-2026-0101 past due since 2026-09-26, undisputed). 3. Cauvery Textiles: Recoverable base amount for INV-2026-0106 upon issuing credit note for 5 shor
+[strategy] Draft Customer Follow-Up - Falcon Fabricators (Attn: Priya Nair): 'Dear Priya, Following up on your email of 8 Dec regarding INV-2026-0111. As requested, we have attached the tax invoice along with the corresponding e-way bill. Since the amount is undisputed, please process the payment to HDFC Bank A/c 50100234567 at your earliest convenience and share the RTGS transaction rece
+[strategy] Draft Customer Follow-Up - Apex Auto Components (Attn: Ravi Menon): 'Dear Ravi, Our records indicate that Tax Invoice INV-2026-0101 for INR 98,530.00 against PO-4411 matured on 2026-09-26 and remains unpaid. Please confirm the payment status and share the remittance advice for our bank reconciliation.'
+[strategy] Draft Customer Follow-Up - Cauvery Textiles (Attn: M. Sundaram): 'Dear Sundaram, Re: INV-2026-0106 and GRN-3301. We have processed a credit note for the 5 short-shipped Pulley 4in units as noted on your GRN. Please find the credit note attached. Kindly release the adjusted balance payment to our account and forward the remittance advice.'
+[strategy] Draft Customer Follow-Up - Himalaya Hardware (Attn: Tenzin Dorje): 'Dear Tenzin, Regarding INV-2026-0116 and your report of 12 damaged cartons of tower bolts (EML-05). Our quality team is reviewing the claim for the INR 15,000 hold. In the interim, please remit the cleared balance portion of the invoice and send us the bank transaction details.'
+[strategy] Draft Customer Follow-Up - Deccan Polymers (Attn: Farah Sheikh): 'Dear Farah, Re: INV-2026-0108. We acknowledge the pricing discrepancy between our invoice rate (INR 1,450) and PO-2255 rate (INR 1,380). We are issuing a credit note for the INR 70/bag difference plus applicable GST. Please remit payment for INV-2026-0107 and the adjusted amount for INV-2026-0108.'
+[strategy] Draft Customer Follow-Up - Jaya Engineering (Attn: S. Balaji): 'Dear Balaji, Thank you for your update on INV-2026-0119. Please find attached the requested bearing test certificates. Kindly forward the bank remittance confirmation for the INR 50,000 part payment and release the remaining balance payment.'
+[strategy] Draft Customer Follow-Up - Everest Electricals (Attn: Anil Joshi): 'Dear Anil, Thank you for your email regarding INV-2026-0109. We have checked our HDFC Bank accounts and have not located the RTGS credit from 30 September 2026. Please share the bank transaction reference number or UTR receipt so our accounts team can trace and credit your account.'
+[strategy] This investigation employs a hybrid extraction, calculation, comparison, and issue-flagging methodology. First, extract baseline billing figures, PO details, GRN acceptances, Remittance Advice cash receipts, and customer email claims for each invoice. Second, execute cash reconciliation and calculate verified received amounts, net outstanding balances, and disputed amounts with
+[strategy] COMPLETENESS CRITERION: Every invoice from INV-2026-0102 to INV-2026-0111 has a dedicated entry stating invoice total, verified amount received, outstanding amount, and disputed amount.
+[strategy] COMPLETENESS CRITERION: No customer email claim is counted as verified cash received without a supporting Remittance Advice or bank payment proof.
+[strategy] COMPLETENESS CRITERION: Every financial figure (billed, received, outstanding, disputed) is explicitly linked to its specific source document.
+[strategy] COMPLETENESS CRITERION: Grounds for every dispute (e.g., short delivery, damaged items, rate variance) are stated with document references.
+[strategy] COMPLETENESS CRITERION: A customer-level worklist is produced, ranked in descending order by money recoverable immediately.
+[strategy] COMPLETENESS CRITERION: A concise, professional draft follow-up email/message is provided for each customer account.
+[strategy] COMPLETENESS CRITERION: All uncertainties, unconfirmed payment claims, or missing documents are explicitly flagged as open questions rather than assumed.
+[observation] Tax Invoice Number: INV-2026-0102 issued by Northwind Industrial Supplies Pvt Ltd
+[observation] Seller Name: Northwind Industrial Supplies Pvt Ltd
+[observation] Seller Address: Plot 14, Peenya Industrial Area, Bengaluru 560058, Karnataka, India
+[observation] Seller GSTIN: 29AABCN1234M1Z5
+[observation] Seller Email: accounts@northwind-supplies.example
+[observation] Buyer Name: Apex Auto Components
+[observation] Buyer Contact Person: Ravi Menon
+[observation] Invoice Date: 2026-10-03
+[observation] Due Date: 2026-11-17
+[observation] Payment Terms: 45 days
+[observation] Buyer PO Reference: PO-4419
+[observation] Line Item 1 Description: Flat washer M10
+[observation] Line Item 1 Quantity: 8000
+[observation] Line Item 1 Rate: INR 1.80 per unit
+[observation] Line Item 1 Amount: INR 14,400.00
+[observation] Invoice Subtotal: INR 14,400.00
+[observation] GST Rate and Amount: GST @ 18% amounting to INR 2,592.00
+[observation] Invoice Total Amount: INR 16,992.00
+[observation] Bank Payment Method: NEFT/RTGS
+[observation] Bank Name: HDFC Bank, Peenya branch
+[observation] Bank Account Number: 50100234567
+[observation] Bank IFSC Code: HDFC0001234
+[observation] Tax Invoice identifier is INV-2026-0103 issued by Northwind Industrial Supplies Pvt Ltd to Bluewave Retail on 2026-09-01.
+[observation] Buyer is Bluewave Retail with buyer contact Sneha Kulkarni and buyer PO reference PO-5102.
+[observation] Invoice date is 2026-09-01 with payment terms of 30 days and a due date of 2026-10-01.
+[observation] Line item 1 details: Shelf bracket 300mm, quantity 1200, rate 165.00 INR, amount 198,000.00 INR.
+[calculation] Subtotal for Tax Invoice INV-2026-0103 is 198,000.00 INR.
+[calculation] GST @ 18% on Tax Invoice INV-2026-0103 is 35,640.00 INR.
+[calculation] Total amount for Tax Invoice INV-2026-0103 is 233,640.00 INR.
+[observation] Payment instructions specify NEFT/RTGS to Northwind Industrial Supplies Pvt Ltd, HDFC Bank, Peenya branch, Account number 50100234567, IFSC HDFC0001234.
+[observation] Tax Invoice INV-2026-0104 issued by seller Northwind Industrial Supplies Pvt Ltd to buyer Bluewave Retail on invoice date 2026-10-20 with due date 2026-11-19 (30 days terms) and buyer PO reference PO-5140, totaling INR 219,008.00 including GST @ 18%.
+[observation] Line item 1: Shelf bracket 450mm, quantity 800, rate INR 210.00, amount INR 168,000.00.
+[observation] Line item 2: End cap, quantity 800, rate INR 22.00, amount INR 17,600.00.
+[calculation] Subtotal for invoice INV-2026-0104 is INR 185,600.00 with GST @ 18% amounting to INR 33,408.00, leading to a total amount billed of INR 219,008.00.
+[observation] Payment instructions require NEFT/RTGS to Northwind Industrial Supplies Pvt Ltd, HDFC Bank, Peenya branch, A/c 50100234567, IFSC HDFC0001234.
+[observation] Tax Invoice identifier is INV-2026-0105 issued by Northwind Industrial Supplies Pvt Ltd to Cauvery Textiles.
+[observation] Buyer is Cauvery Textiles with buyer contact M. Sundaram under buyer PO reference PO-3301.
+[observation] Invoice date is 2026-07-05 with payment terms of 60 days establishing a due date of 2026-09-03.
+[observation] Line item 1 details: Drive belt A-42, quantity 60, rate 480.00 INR, line amount 28,800.00 INR.
+[calculation] Invoice financial summary: Subtotal 28,800.00 INR, GST @ 18% amounting to 5,184.00 INR, total invoice amount 33,984.00 INR.
+[observation] Payment instructions require NEFT/RTGS to Northwind Industrial Supplies Pvt Ltd, HDFC Bank, Peenya branch, Account 50100234567, IFSC HDFC0001234.
+[analysis] For Invoice INV-2026-0105 (Cauvery Textiles), total billed amount is 33,984.00 INR, verified received amount is 0.00 INR, net outstanding is 33,984.00 INR, and disputed amount is 0.00 INR pending further document cross-reference.
+[observation] Tax Invoice identifier: INV-2026-0106 issued by Northwind Industrial Supplies Pvt Ltd to buyer Cauvery Textiles on invoice date 2026-09-18 with due date 2026-11-17 under 60 days payment terms, referencing Buyer PO reference PO-3344 for a total amount of INR 55,047.00 inclusive of GST @ 18% amounting to INR 8,397.00 and subtotal of INR 46,650.00.
+[observation] Seller details: Northwind Industrial Supplies Pvt Ltd, Plot 14, Peenya Industrial Area, Bengaluru 560058, Karnataka, India, GSTIN 29AABCN1234M1Z5, email accounts@northwind-supplies.example.
+[observation] Buyer details: Cauvery Textiles, Buyer contact M. Sundaram.
+[observation] Line item 1: Drive belt B-58, quantity 40, rate INR 610.00, amount INR 24,400.00.
+[observation] Line item 2: Pulley 4in, quantity 25, rate INR 890.00, amount INR 22,250.00.
+[observation] Payment instructions: Payment by NEFT/RTGS to Northwind Industrial Supplies Pvt Ltd, HDFC Bank, Peenya branch, A/c 50100234567, IFSC HDFC0001234.
+[observation] Tax Invoice identifier is INV-2026-0107.
+[observation] Seller is Northwind Industrial Supplies Pvt Ltd located at Plot 14, Peenya Industrial Area, Bengaluru 560058, Karnataka, India.
+[observation] Seller GSTIN is 29AABCN1234M1Z5 and email is accounts@northwind-supplies.example.
+[observation] Buyer is Deccan Polymers, with buyer contact Farah Sheikh.
+[observation] Invoice date is 2026-09-25.
+[observation] Payment terms are 30 days, making the due date 2026-10-25.
+[observation] Buyer Purchase Order reference is PO-2210.
+[observation] Line item 1 description: HDPE granules 25kg, quantity 200, rate INR 1,450.00, amount INR 290,000.00.
+[observation] Subtotal is INR 290,000.00.
+[observation] GST @ 18% is INR 52,200.00.
+[observation] Invoice total amount is INR 342,200.00.
+[observation] Payment instructions specify payment by NEFT/RTGS to Northwind Industrial Supplies Pvt Ltd, HDFC Bank, Peenya branch, A/c 50100234567, IFSC HDFC0001234.
+[observation] Tax Invoice identifier is INV-2026-0109.
+[observation] Buyer is Everest Electricals, with buyer contact Anil Joshi and buyer PO reference PO-7712.
+[observation] Invoice date is 2026-08-30, payment terms are 45 days, and payment due date is 2026-10-14.
+[observation] Line item 1: MCB 32A, quantity 300, rate INR 340.00, amount INR 102,000.00.
+[observation] Line item 2: Distribution board 8-way, quantity 40, rate INR 2,650.00, amount INR 106,000.00.
+[calculation] Subtotal amount is INR 208,000.00, GST at 18% is INR 37,440.00, and total invoice amount is INR 245,440.00.
+[observation] Tax Invoice number is INV-2026-0110 dated 2026-10-28 issued by Northwind Industrial Supplies Pvt Ltd to Everest Electricals for a total amount of INR 92,040.00.
+[observation] Buyer is Everest Electricals with buyer contact Anil Joshi, referencing Buyer PO reference PO-7788.
+[observation] Due date for Tax Invoice INV-2026-0110 is 2026-12-12 based on payment terms of 45 days.
+[observation] Line item 1 of Tax Invoice INV-2026-0110: MCB 63A, Quantity 150, Rate INR 520.00, Amount INR 78,000.00.
+[calculation] Tax Invoice INV-2026-0110 subtotal is INR 78,000.00 with GST @ 18% amounting to INR 14,040.00, resulting in a total of INR 92,040.00.
+[observation] Payment instructions for Tax Invoice INV-2026-0110 specify payment by NEFT/RTGS to Northwind Industrial Supplies Pvt Ltd, HDFC Bank, Peenya branch, A/c 50100234567, IFSC HDFC0001234.
+[observation] Seller name is Northwind Industrial Supplies Pvt Ltd with address Plot 14, Peenya Industrial Area, Bengaluru 560058, Karnataka, India, GSTIN 29AABCN1234M1Z5, and email accounts@northwind-supplies.example.
+[observation] Tax Invoice number is INV-2026-0111.
+[observation] Buyer is Falcon Fabricators with buyer contact Priya Nair and PO reference PO-6120.
+[observation] Invoice date is 2026-06-15.
+[observation] Payment terms are 30 days with a due date of 2026-07-15.
+[observation] Line item 1 description is MS angle 50x50x6, quantity is 3000, rate is 62.00 INR, and amount is 186,000.00 INR.
+[observation] Subtotal for invoice INV-2026-0111 is 186,000.00 INR.
+[observation] GST @ 18% is 33,480.00 INR.
+[observation] Total invoice amount is 219,480.00 INR.
+[observation] Tax Invoice identifier is INV-2026-0108 issued by Northwind Industrial Supplies Pvt Ltd to Deccan Polymers.
+[observation] Seller is Northwind Industrial Supplies Pvt Ltd, located at Plot 14, Peenya Industrial Area, Bengaluru 560058, Karnataka, India with GSTIN 29AABCN1234M1Z5 and email accounts@northwind-supplies.example.
+[observation] Buyer is Deccan Polymers and buyer contact person is Farah Sheikh.
+[observation] Invoice date for INV-2026-0108 is 2026-11-02.
+[observation] Credit terms are 30 days and the due date is 2026-12-02.
+[observation] Buyer Purchase Order reference is PO-2255.
+[observation] Line item 1 description is HDPE granules 25kg, quantity is 150 units, rate is INR 1,450.00 per unit, and total amount is INR 217,500.00.
+[calculation] Line item calculation check: 150 units × INR 1,450.00 = INR 217,500.00, matching the stated subtotal.
+[observation] Subtotal for invoice INV-2026-0108 is INR 217,500.00.
+[observation] GST at 18% is INR 39,150.00.
+[calculation] GST verification: 18% × INR 217,500.00 = INR 39,150.00.
+[observation] Total invoice amount for INV-2026-0108 is INR 256,650.00.
+[calculation] Total invoice calculation check: Subtotal INR 217,500.00 + GST INR 39,150.00 = INR 256,650.00.
+[gap] No remittance advice or payment receipt is present in INV-2026-0108.md to confirm whether INR 256,650.00 has been paid by Deccan Polymers.
+[strategy] This investigation employs an integrated accounts receivable reconciliation framework combining data extraction, document cross-matching, mathematical balance calculation, dispute identification, and priority worklist synthesis. Every invoice will be audited against its matching Purchase Order, Goods Receipt Note, Remittance Advice, and customer correspondence to establish prov
+[strategy] COMPLETENESS CRITERION: Every invoice (INV-2026-0112 through INV-2026-0121) has a completed record stating total amount, verified amount received, outstanding balance, dispute status/grounds, proving documents, and next action.
+[strategy] COMPLETENESS CRITERION: No payment is credited based solely on invoice age or unverified customer email promises.
+[strategy] COMPLETENESS CRITERION: All figures (billed, received, outstanding) are explicitly linked to documentary proof (Invoices, Remittance Advices, Bank records, GRNs).
+[strategy] COMPLETENESS CRITERION: Disputed invoices clearly state the specific commercial/technical reason and reference the source document recording the dispute.
+[strategy] COMPLETENESS CRITERION: A customer-level worklist is generated, correctly aggregated across all six customers, and ranked strictly by immediately recoverable cash.
+[strategy] COMPLETENESS CRITERION: Each customer entry on the worklist includes a concrete evidence summary and a tailored draft follow-up message.
+[strategy] COMPLETENESS CRITERION: All unresolved document gaps, missing records, or contradictory claims are explicitly cataloged as open questions rather than resolved by assumption.
+[observation] Tax Invoice identifier: INV-2026-0112
+[observation] Seller accounts email: accounts@northwind-supplies.example
+[observation] Buyer name: Falcon Fabricators
+[observation] Buyer contact person: Priya Nair
+[observation] Invoice date: 2026-10-08
+[observation] Due date: 2026-11-07
+[observation] Payment terms: 30 days
+[observation] Buyer PO reference: PO-6188
+[observation] Line item 1 description: MS plate 6mm
+[observation] Line item 1 quantity: 900
+[observation] Line item 1 rate: 78.50 INR
+[observation] Line item 1 amount: 70,650.00 INR
+[observation] Subtotal amount: 70,650.00 INR
+[observation] GST percentage and amount: GST @ 18% amounting to 12,717.00 INR
+[observation] Total invoice amount: 83,367.00 INR
+[observation] Payment method requirement: Payment by NEFT/RTGS to Northwind Industrial Supplies Pvt Ltd
+[observation] Bank details: HDFC Bank, Peenya branch, A/c 50100234567, IFSC HDFC0001234
+[observation] Tax Invoice reference number is INV-2026-0113.
+[observation] Buyer is Ganga Chemicals with buyer contact Vikram Rao.
+[observation] Invoice date is 2026-09-09.
+[observation] Due date is 2026-10-09 under payment terms of 30 days.
+[observation] Buyer PO reference is PO-8811.
+[observation] Line item 1 description is Caustic soda flakes 25kg with quantity 120, rate of 1,180.00 INR, and amount of 141,600.00 INR.
+[observation] Invoice subtotal is 141,600.00 INR.
+[observation] GST at 18% is 25,488.00 INR.
+[observation] Total invoice amount is 167,088.00 INR.
+[observation] Tax Invoice identifier is INV-2026-0114.
+[observation] Buyer is Ganga Chemicals, with buyer contact Vikram Rao.
+[observation] Invoice date is 2026-11-10.
+[observation] Due date is 2026-12-10, with terms of 30 days.
+[observation] Buyer PO reference is PO-8845.
+[observation] Line item 1: Soda ash light 25kg, quantity 80, rate INR 980.00, amount INR 78,400.00.
+[observation] Subtotal is INR 78,400.00.
+[observation] GST @ 18% is INR 14,112.00.
+[observation] Total invoice amount is INR 92,512.00.
+[observation] Payment terms require payment by NEFT/RTGS to Northwind Industrial Supplies Pvt Ltd, HDFC Bank, Peenya branch, Account 50100234567, IFSC HDFC0001234.
+[observation] Tax Invoice identifier is INV-2026-0115 issued by Northwind Industrial Supplies Pvt Ltd
+[observation] Seller is Northwind Industrial Supplies Pvt Ltd located at Plot 14, Peenya Industrial Area, Bengaluru 560058, Karnataka, India with GSTIN 29AABCN1234M1Z5 and email accounts@northwind-supplies.example
+[observation] Buyer is Himalaya Hardware with buyer contact Tenzin Dorje
+[observation] Invoice date is 2026-08-02
+[observation] Due date is 2026-09-01 based on payment terms of 30 days
+[observation] Buyer PO reference is PO-1902
+[observation] Line item 1: Door hinge SS 4in, quantity 2000, rate INR 96.00, amount INR 192,000.00
+[observation] Subtotal amount is INR 192,000.00
+[observation] GST @ 18% is INR 34,560.00
+[calculation] Total invoice amount is INR 226,560.00
+[observation] Payment instructions require NEFT/RTGS to Northwind Industrial Supplies Pvt Ltd, HDFC Bank, Peenya branch, Account number 50100234567, IFSC code HDFC0001234
+[observation] Tax Invoice identifier is INV-2026-0116 dated 2026-10-14.
+[observation] Buyer is Himalaya Hardware with buyer contact Tenzin Dorje and buyer PO reference PO-1955.
+[observation] Due date for Tax Invoice INV-2026-0116 is 2026-11-13 based on 30 days payment terms.
+[observation] Invoice line item 1: Tower bolt 6in, quantity 1500, rate INR 74.00, amount INR 111,000.00.
+[observation] Subtotal for Tax Invoice INV-2026-0116 is INR 111,000.00.
+[observation] GST @ 18% for Tax Invoice INV-2026-0116 is INR 19,980.00.
+[observation] Total amount for Tax Invoice INV-2026-0116 is INR 130,980.00.
+[observation] Tax Invoice identifier is INV-2026-0117 dated 2026-09-30 issued by seller Northwind Industrial Supplies Pvt Ltd to buyer Indigo Packaging.
+[observation] Seller details: Northwind Industrial Supplies Pvt Ltd, Plot 14, Peenya Industrial Area, Bengaluru 560058, Karnataka, India, GSTIN 29AABCN1234M1Z5, accounts@northwind-supplies.example.
+[observation] Buyer details: Indigo Packaging, buyer contact Meera Iyer, referencing buyer PO reference PO-3010.
+[observation] Invoice payment terms: due date 2026-11-14 with terms of 45 days from invoice date 2026-09-30.
+[observation] Line item 1: Corrugated sheet 3-ply, quantity 4000, rate INR 38.00, amount INR 152,000.00.
+[calculation] Financial summary: Subtotal is INR 152,000.00, GST @ 18% is INR 27,360.00, Total invoice amount is INR 179,360.00.
+[observation] Payment instructions: Payment by NEFT/RTGS to Northwind Industrial Supplies Pvt Ltd, HDFC Bank, Peenya branch, Account number 50100234567, IFSC HDFC0001234.
+[observation] Tax Invoice reference number INV-2026-0118 issued by Northwind Industrial Supplies Pvt Ltd to buyer Indigo Packaging on invoice date 2026-11-06.
+[observation] Seller name is Northwind Industrial Supplies Pvt Ltd, located at Plot 14, Peenya Industrial Area, Bengaluru 560058, Karnataka, India, with GSTIN 29AABCN1234M1Z5 and email accounts@northwind-supplies.example.
+[observation] Buyer is Indigo Packaging with buyer contact Meera Iyer and buyer PO reference PO-3066.
+[observation] Payment due date is 2026-12-21 based on terms of 45 days from invoice date 2026-11-06.
+[observation] Invoice line item 1: Stretch film 500mm, quantity 300, rate INR 410.00, amount INR 123,000.00.
+[observation] Subtotal amount for Tax Invoice INV-2026-0118 is INR 123,000.00.
+[observation] GST at 18% on Tax Invoice INV-2026-0118 is INR 22,140.00.
+[observation] Total amount for Tax Invoice INV-2026-0118 is INR 145,140.00.
+[observation] Payment instructions require NEFT/RTGS to Northwind Industrial Supplies Pvt Ltd, HDFC Bank, Peenya branch, Account number 50100234567, IFSC HDFC0001234.
+[observation] Tax Invoice reference is INV-2026-0119 dated 2026-07-22 issued by Northwind Industrial Supplies Pvt Ltd to Jaya Engineering.
+[observation] Buyer is Jaya Engineering with buyer contact S. Balaji, referencing Buyer PO reference PO-4501.
+[observation] Invoice due date is 2026-08-21 based on payment terms of 30 days from invoice date 2026-07-22.
+[observation] Line item 1: Ball bearing 6205, Quantity 500, Rate INR 210.00, Amount INR 105,000.00.
+[observation] Invoice subtotal is INR 105,000.00, GST @ 18% is INR 18,900.00, and Total invoice amount is INR 123,900.00.
+[observation] Tax Invoice number INV-2026-0120 issued by seller Northwind Industrial Supplies Pvt Ltd to buyer Jaya Engineering.
+[observation] Buyer details: Jaya Engineering, buyer contact S. Balaji, referencing Buyer PO reference PO-4560.
+[observation] Invoice date is 2026-10-25 with due date 2026-11-24 based on payment terms of 30 days.
+[observation] Line item 1: Ball bearing 6206, quantity 300, rate 265.00 INR, amount 79,500.00 INR.
+[calculation] Invoice financial summary: Subtotal 79,500.00 INR, GST at 18% amounting to 14,310.00 INR, total invoice amount 93,810.00 INR.
+[observation] Payment instructions: Payment by NEFT/RTGS to Northwind Industrial Supplies Pvt Ltd, HDFC Bank, Peenya branch, Account number 50100234567, IFSC code HDFC0001234.
+[observation] Tax Invoice reference is INV-2026-0121 issued by Northwind Industrial Supplies Pvt Ltd to Krishna Metals.
+[observation] Buyer is Krishna Metals with buyer contact Deepak Verma, referencing Buyer PO reference PO-5501.
+[observation] Invoice date is 2026-09-12 with a due date of 2026-11-11 based on 60 days payment terms.
+[observation] Line item 1 details: GI pipe 1in, Quantity 600, Rate INR 340.00, Amount INR 204,000.00.
+[observation] Invoice financial summary: Subtotal is INR 204,000.00, GST @ 18% is INR 36,720.00, resulting in a total of INR 240,720.00.
+[observation] Tax Invoice INV-2026-0112 was issued by Northwind Industrial Supplies Pvt Ltd to buyer Falcon Fabricators on 2026-10-08 for a total billed amount of INR 83,367.00.
+[calculation] Invoice INV-2026-0112 has a subtotal of INR 70,650.00 and an 18% GST of INR 12,717.00, resulting in a total billed amount of INR 83,367.00.
+[observation] Line item 1 of INV-2026-0112 is MS plate 6mm, quantity 900 at a rate of INR 78.50, totaling INR 70,650.00.
+[observation] The due date for INV-2026-0112 is 2026-11-07, based on terms of 30 days from the invoice date of 2026-10-08.
+[observation] The buyer purchase order reference for INV-2026-0112 is PO-6188, with buyer contact Priya Nair.
+[analysis] INV-2026-0112 has no active customer disputes documented in the provided source files.
+[strategy] Next action for INV-2026-0112: Issue a payment reminder to Falcon Fabricators (contact Priya Nair) as the invoice is past its due date of 2026-11-07 with an outstanding balance of INR 83,367.00.
+[calculation] Invoice INV-2026-0113 total billed amount is INR 167,088.00, comprising INR 141,600.00 subtotal and INR 25,488.00 GST at 18%.
+[observation] Invoice INV-2026-0113 details: Buyer is Ganga Chemicals, Buyer contact is Vikram Rao, Invoice date is 2026-09-09, Due date is 2026-10-09 (30 days terms), Buyer PO reference is PO-8811.
+[observation] Invoice INV-2026-0113 line item: Caustic soda flakes 25kg, Quantity 120, Rate INR 1,180.00, Amount INR 141,600.00.
+[observation] Verified received amount for invoice INV-2026-0113 is INR 0.00 as no formal remittance advice or bank record confirms receipt.
+[observation] Invoice INV-2026-0113 has no active customer dispute documented in the source text.
+[calculation] Invoice INV-2026-0114 total billed amount is INR 92,512.00, comprising INR 78,400.00 subtotal and INR 14,112.00 GST at 18%.
+[observation] Invoice INV-2026-0114 details: Buyer is Ganga Chemicals, Buyer contact is Vikram Rao, Invoice date is 2026-11-10, Due date is 2026-12-10 (30 days terms), Buyer PO reference is PO-8845.
+[observation] Invoice INV-2026-0114 line item: Soda ash light 25kg, Quantity 80, Rate INR 980.00, Amount INR 78,400.00.
+[observation] Verified received amount for invoice INV-2026-0114 is INR 0.00 as no formal remittance advice or bank record confirms receipt.
+[observation] Invoice INV-2026-0114 has no active customer dispute documented in the source text.
+[strategy] Customer-level worklist for Ganga Chemicals: Total recoverable balance is INR 259,600.00 across INV-2026-0113 (INR 167,088.00) and INV-2026-0114 (INR 92,512.00).
+[strategy] Draft follow-up message for Ganga Chemicals (Vikram Rao): Dear Vikram Rao, Our records indicate two outstanding invoices for Ganga Chemicals: INV-2026-0113 dated 2026-09-09 for INR 167,088.00 (PO-8811) and INV-2026-0114 dated 2026-11-10 for INR 92,512.00 (PO-8845), totaling INR 259,600.00. Please remit payment via NEFT/RTGS to HDFC Bank A/c 50100234567 (IFSC HDFC0001234) and sh
+[gap] [Source 'INV-2026-0113.md & INV-2026-0114.md' not in document registry — claim discarded] Needs verification: Source files for INV-2026-0113 and INV-2026-0114 contain duplicated text blocks across sections (Purchase Order, Goods Receipt Note, Remittance Advice, Customer Email) rather than distinct documents,
+[calculation] Invoice INV-2026-0115 total billed amount is INR 226,560.00, comprising a subtotal of INR 192,000.00 and GST @ 18% amounting to INR 34,560.00.
+[observation] Invoice INV-2026-0115 buyer is Himalaya Hardware, contact Tenzin Dorje, dated 2026-08-02, due 2026-09-01 under 30-day terms, referencing PO-1902.
+[observation] Invoice INV-2026-0115 line item 1: Door hinge SS 4in, quantity 2000, rate INR 96.00, amount INR 192,000.00.
+[gap] No formal remittance advice or bank records are present in the provided source documents for INV-2026-0115 to prove receipt of cash.
+[observation] No active customer dispute is documented for INV-2026-0115 in the provided source materials.
+[strategy] Next action for INV-2026-0115: Verify HDFC Bank A/c 50100234567 for any unallocated NEFT/RTGS transfers from Himalaya Hardware, and if unverified, issue a formal overdue payment notice for INR 226,560.00.
+[calculation] Invoice INV-2026-0116 total billed amount is INR 130,980.00, comprising a subtotal of INR 111,000.00 and GST @ 18% amounting to INR 19,980.00.
+[observation] Invoice INV-2026-0116 buyer is Himalaya Hardware, contact Tenzin Dorje, dated 2026-10-14, due 2026-11-13 under 30-day terms, referencing PO-1955.
+[observation] Invoice INV-2026-0116 line item 1: Tower bolt 6in, quantity 1500, rate INR 74.00, amount INR 111,000.00.
+[gap] No formal remittance advice or bank records are present in the provided source documents for INV-2026-0116 to prove receipt of cash.
+[observation] No active customer dispute is documented for INV-2026-0116 in the provided source materials.
+[strategy] Next action for INV-2026-0116: Monitor HDFC Bank A/c 50100234567 as the due date of 2026-11-13 approaches, and follow up with Tenzin Dorje at Himalaya Hardware if payment is not received.
+[analysis] Customer-level collections worklist for Himalaya Hardware: Total billed across INV-2026-0115 (INR 226,560.00) and INV-2026-0116 (INR 130,980.00) is INR 357,540.00. Total verified received is INR 0.00. Total recoverable now (overdue past 2026-09-01) is INR 226,560.00.
+[strategy] Draft follow-up message to Himalaya Hardware (Tenzin Dorje): Dear Tenzin Dorje, our records indicate invoice INV-2026-0115 for INR 226,560.00 (PO-1902, due 2026-09-01) is currently overdue. Additionally, invoice INV-2026-0116 for INR 130,980.00 (PO-1955) is due on 2026-11-13. Please remit the total outstanding balance of INR 357,540.00 to HDFC Bank A/c 50100234567 (IFSC HDFC000
+[strategy] This task requires a multi-step analytical process combining data extraction, three-way matching (PO vs Invoice vs GRN), payment reconciliation (Invoice vs Remittance Advice), financial calculation (net balance due and recoverable cash), dispute analysis, and communication drafting. We will reconcile each invoice line-by-line using verified documentary proof, separate confirmed
+[strategy] COMPLETENESS CRITERION: Every tax invoice in the document set has a complete financial breakdown: total invoiced amount, confirmed cash received, outstanding balance, and disputed amount.
+[strategy] COMPLETENESS CRITERION: Every claimed payment is verified by a formal Remittance Advice or explicit financial record, with unverified email claims explicitly marked as unconfirmed.
+[strategy] COMPLETENESS CRITERION: Every dispute is documented with its specific grounds (e.g., short delivery, damaged items, rate mismatch) and cross-referenced with GRNs or correspondence.
+[strategy] COMPLETENESS CRITERION: Each number (billed, paid, outstanding, disputed) is cited with its exact source document name and section.
+[strategy] COMPLETENESS CRITERION: A customer-level collection worklist is produced, strictly ranked by the amount of cash recoverable immediately.
+[strategy] COMPLETENESS CRITERION: A concise, professional follow-up draft message is provided for each customer account.
+[strategy] COMPLETENESS CRITERION: All unresolved document gaps, unconfirmed payments, or missing GRNs are explicitly listed as open questions rather than assumed.
+[observation] Tax Invoice Number: INV-2026-0122
+[observation] Buyer Name: Lakshmi Traders
+[observation] Buyer Contact: Kavitha R
+[observation] Invoice Date: 2026-10-01
+[observation] Due Date: 2026-10-31
+[observation] Buyer PO Reference: PO-6602
+[observation] Line Item 1: Hand tools set, Quantity: 100, Rate: INR 1,250.00, Amount: INR 125,000.00
+[observation] Subtotal Amount: INR 125,000.00
+[observation] GST @ 18%: INR 22,500.00
+[observation] Total Invoice Value: INR 147,500.00
+[observation] Payment Bank Details: NEFT/RTGS to Northwind Industrial Supplies Pvt Ltd, HDFC Bank, Peenya branch, A/c 50100234567, IFSC HDFC0001234
+[observation] Purchase Order number is PO-1902.
+[observation] Buyer is Himalaya Hardware.
+[observation] Buyer contact is Tenzin Dorje.
+[observation] Supplier is Northwind Industrial Supplies Pvt Ltd.
+[observation] Payment terms are 30-60 days from invoice date as agreed.
+[observation] Delivery terms specify delivery to buyer godown, with buyer to arrange transport.
+[observation] Line item 1 description is Door hinge SS 4in.
+[observation] Line item 1 quantity is 2000 units.
+[observation] Line item 1 rate is INR 96.00 per unit.
+[observation] Line item 1 total amount is INR 192,000.00.
+[observation] Requirement states that prices on this PO are agreed prices and any invoice priced above this PO needs a written price revision before payment.
+[observation] Purchase Order number is PO-1955.
+[observation] Buyer contact person is Tenzin Dorje.
+[observation] Purchase Order date is 2026.
+[observation] Payment terms are as agreed, 30-60 days from invoice date.
+[observation] Line item 1 description is Tower bolt 6in.
+[observation] Line item 1 quantity is 1500 units.
+[observation] Line item 1 rate is INR 74.00 per unit.
+[observation] Line item 1 total amount is INR 111,000.00.
+[observation] Prices on Purchase Order PO-1955 are the agreed prices.
+[observation] Any invoice priced above Purchase Order PO-1955 requires a written price revision before payment.
+[observation] Purchase Order number is PO-2255.
+[observation] Buyer is Deccan Polymers.
+[observation] Buyer Contact is Farah Sheikh.
+[observation] Delivery terms specify Buyer godown, with buyer to arrange transport.
+[observation] Table item 1 description is HDPE granules 25kg.
+[observation] Table item 1 quantity is 150.
+[observation] Table item 1 rate is INR 1,450.00.
+[observation] Table item 1 amount is INR 217,500.00.
+[observation] Prices on this PO are the agreed prices; any invoice priced above this PO needs a written price revision before payment.
+[observation] Purchase Order PO-3010 is issued by Buyer Indigo Packaging to Supplier Northwind Industrial Supplies Pvt Ltd in the year 2026.
+[observation] The buyer contact for Purchase Order PO-3010 is Meera Iyer.
+[observation] Payment terms for Purchase Order PO-3010 are as agreed, 30-60 days from invoice date.
+[observation] Delivery terms for Purchase Order PO-3010 specify delivery to buyer godown, with the buyer to arrange transport.
+[observation] Purchase Order PO-3010 line item 1 is Corrugated sheet 3-ply with a quantity of 4000, rate of 38.00 INR, and total amount of 152,000.00 INR.
+[observation] Prices on Purchase Order PO-3010 are the agreed prices, and any invoice priced above this PO needs a written price revision before payment.
+[observation] Purchase Order number is PO-3066 from document # Purchase Order PO-3066.
+[observation] Buyer is Indigo Packaging.
+[observation] Contact person for the buyer is Meera Iyer.
+[observation] PO date is specified as 2026.
+[observation] Line item 1 description: Stretch film 500mm, Quantity: 300, Rate (INR): 410.00, Amount (INR): 123,000.00.
+[observation] Condition states prices on this PO are the agreed prices, and any invoice priced above this PO needs a written price revision before payment.
+[observation] Purchase Order number is PO-3301
+[observation] Buyer is Cauvery Textiles
+[observation] Contact person for the buyer is M. Sundaram
+[observation] Supplier is Northwind Industrial Supplies Pvt Ltd
+[observation] Payment terms are as agreed, 30-60 days from invoice date
+[observation] Delivery terms specify delivery to buyer godown, buyer to arrange transport
+[observation] Item 1 Description: Drive belt A-42
+[observation] Item 1 Rate: 480.00 INR
+[observation] Item 1 Amount: 28,800.00 INR
+[observation] Prices on PO-3301 are the agreed prices and any invoice priced above this PO requires a written price revision before payment
+[observation] Purchase Order number is PO-3344
+[observation] Buyer Contact is M. Sundaram
+[observation] Delivery terms specify Buyer godown, buyer to arrange transport
+[observation] Line item 1 description is Drive belt B-58 with quantity 40, rate INR 610.00, and amount INR 24,400.00
+[observation] Line item 2 description is Pulley 4in with quantity 25, rate INR 890.00, and amount INR 22,250.00
+[observation] Condition states prices on this PO are the agreed prices, and any invoice priced above this PO needs a written price revision before payment
+[observation] Purchase Order number is PO-4411.
+[observation] Buyer is Apex Auto Components.
+[observation] Contact person for the buyer is Ravi Menon.
+[observation] Item 1 description is Hex bolt M10x60 zinc, quantity 5000, rate INR 12.50, amount INR 62,500.00.
+[observation] Item 2 description is Hex nut M10 zinc, quantity 5000, rate INR 4.20, amount INR 21,000.00.
+[observation] Purchase Order PO-2210 issued by buyer Deccan Polymers to supplier Northwind Industrial Supplies Pvt Ltd has PO date of 2026.
+[observation] Purchase Order PO-2210 contact person is Farah Sheikh.
+[observation] Purchase Order PO-2210 payment terms are 'As agreed, 30-60 days from invoice date'.
+[observation] Purchase Order PO-2210 delivery terms specify delivery to buyer godown, with buyer to arrange transport.
+[observation] Purchase Order PO-2210 item 1 is HDPE granules 25kg with quantity 25kg units of 200, rate of INR 1,450.00, and amount of INR 290,000.00.
+[calculation] Verification of PO-2210 item line calculation: 200 quantity x INR 1,450.00 rate = INR 290,000.00 amount.
+[observation] Purchase Order PO-2210 conditions state that prices on the PO are agreed prices and any invoice priced above the PO requires a written price revision before payment.
+[gap] Task-state row for Invoice Ledger Record corresponding to PO-2210 lacks exact billed tax invoice number and specific invoice date from a tax invoice document.
+[analysis] Tax Invoice INV-2026-0122 issued by Northwind Industrial Supplies Pvt Ltd to Lakshmi Traders on 2026-10-01 for INR 147,500.00.
+[analysis] Invoice INV-2026-0122 details buyer as Lakshmi Traders, contact Kavitha R, due date 2026-10-31 with 30 days terms, and PO reference PO-6602.
+[calculation] INV-2026-0122 subtotal is INR 125,000.00, GST @ 18% is INR 22,500.00, resulting in a total invoice value of INR 147,500.00.
+[analysis] Purchase Order PO-1902 issued by Himalaya Hardware, contact Tenzin Dorje, to Northwind Industrial Supplies Pvt Ltd.
+[analysis] PO-1902 payment terms are 30-60 days from invoice date, with delivery to buyer godown (buyer arranging transport).
+[analysis] Purchase Order PO-1955 issued by Himalaya Hardware, contact Tenzin Dorje, to Northwind Industrial Supplies Pvt Ltd.
+[analysis] PO-1955 payment terms are 30-60 days from invoice date, with delivery to buyer godown (buyer arranging transport).
+[gap] No formal remittance advice or bank payment record is currently available in the batch for INV-2026-0122, leaving actual cash receipt unverified.
+[gap] No tax invoices corresponding to PO-1902 or PO-1955 are present in the provided source documents for Himalaya Hardware.
+[gap] No Goods Receipt Notes (GRN) are present in the source documents for either Lakshmi Traders or Himalaya Hardware.
+[gap] No remittance advices or customer emails are present in the source documents folder.
+[strategy] For Lakshmi Traders (INV-2026-0122), verify bank statement for receipt of INR 147,500.00 since due date was 2026-10-31; if unpaid, issue formal follow-up to Kavitha R.
+[strategy] This task requires a combined financial extraction, document reconciliation, calculation, and issue-flagging approach. The analyst will extract contract terms and amounts from POs and Tax Invoices, cross-examine them against Goods Receipt Notes (GRNs) and Remittance Advices to establish proven receipts, calculate outstanding amounts and disputed figures, treat customer email as
+[strategy] COMPLETENESS CRITERION: Every tax invoice across all customer files is individually accounted for with invoice total, proven received amount, outstanding balance, and disputed amount.
+[strategy] COMPLETENESS CRITERION: No payment is assumed based on invoice age; every credited payment is backed by a specific remittance advice or financial receipt document reference.
+[strategy] COMPLETENESS CRITERION: Customer email statements claiming payment are explicitly evaluated and categorized as unproven claims unless supported by remittance documentation.
+[strategy] COMPLETENESS CRITERION: Disputed amounts are clearly broken down with specific grounds cited directly from GRNs or customer correspondence.
+[strategy] COMPLETENESS CRITERION: A customer-level worklist is produced, ranked in descending order by immediate recoverable money.
+[strategy] COMPLETENESS CRITERION: Each customer entry includes a clear evidence summary, identified open questions, and a ready-to-send draft follow-up message.
+[strategy] COMPLETENESS CRITERION: All document gaps or unresolvable evidentiary conflicts are explicitly flagged as open questions.
+[observation] Purchase Order PO-4419 issued by Buyer Apex Auto Components to Supplier Northwind Industrial Supplies Pvt Ltd in 2026.
+[observation] Buyer contact for Apex Auto Components on Purchase Order PO-4419 is Ravi Menon.
+[observation] Payment terms for Purchase Order PO-4419 are as agreed, 30-60 days from invoice date.
+[observation] Delivery terms for Purchase Order PO-4419 specify delivery to buyer godown, with the buyer to arrange transport.
+[observation] Purchase Order PO-4419 line item 1: Flat washer M10, Quantity 8000, Rate INR 1.80, Amount INR 14,400.00.
+[observation] Condition in Purchase Order PO-4419: Prices on this PO are the agreed prices. Any invoice priced above this PO needs a written price revision before payment.
+[observation] Purchase Order number is PO-4501.
+[observation] Buyer is Jaya Engineering.
+[observation] Buyer contact person is S. Balaji.
+[observation] Table item 1 description is Ball bearing 6205.
+[observation] Table item 1 quantity is 500.
+[observation] Table item 1 rate is INR 210.00.
+[observation] Table item 1 amount is INR 105,000.00.
+[observation] Prices on PO-4501 are the agreed prices, and any invoice priced above this PO requires a written price revision before payment.
+[observation] Purchase Order number is PO-4560.
+[observation] Buyer Contact is S. Balaji.
+[observation] Delivery terms specify Buyer godown, buyer to arrange transport.
+[observation] Line item 1 description is Ball bearing 6206.
+[observation] Line item 1 quantity is 300.
+[observation] Line item 1 rate is INR 265.00 per unit.
+[observation] Line item 1 total amount is INR 79,500.00.
+[observation] Prices on this PO are the agreed prices, and any invoice priced above this PO needs a written price revision before payment.
+[observation] Purchase Order number is PO-5102.
+[observation] Buyer is Bluewave Retail.
+[observation] Contact person for the buyer is Sneha Kulkarni.
+[observation] Delivery terms are buyer godown, buyer to arrange transport.
+[observation] Item 1 description is Shelf bracket 300mm.
+[observation] Item 1 quantity is 1200.
+[observation] Item 1 rate is INR 165.00 per unit.
+[observation] Item 1 total amount is INR 198,000.00.
+[observation] Prices on the PO are agreed prices and any invoice priced above this PO needs a written price revision before payment.
+[observation] Purchase Order number is PO-5140.
+[observation] Buyer contact is Sneha Kulkarni.
+[observation] Item 1 description is Shelf bracket 450mm with quantity 800, rate 210.00 INR, and amount 168,000.00 INR.
+[observation] Item 2 description is End cap with quantity 800, rate 22.00 INR, and amount 17,600.00 INR.
+[observation] Prices on this PO are the agreed prices and any invoice priced above this PO needs a written price revision before payment.
+[observation] Purchase Order number is PO-5501.
+[observation] Buyer is Krishna Metals.
+[observation] Buyer contact is Deepak Verma.
+[observation] Line item 1 description is GI pipe 1in.
+[observation] Line item 1 quantity is 600.
+[observation] Line item 1 rate is INR 340.00.
+[observation] Line item 1 amount is INR 204,000.00.
+[observation] Prices on PO-5501 are the agreed prices.
+[observation] Any invoice priced above PO-5501 requires a written price revision before payment.
+[observation] Purchase Order number PO-6120 issued by buyer Falcon Fabricators to supplier Northwind Industrial Supplies Pvt Ltd in 2026.
+[observation] Buyer for Purchase Order PO-6120 is Falcon Fabricators.
+[observation] Contact person for buyer Falcon Fabricators is Priya Nair.
+[observation] Supplier for Purchase Order PO-6120 is Northwind Industrial Supplies Pvt Ltd.
+[observation] Purchase Order PO-6120 date is 2026.
+[observation] Payment terms for Purchase Order PO-6120 are as agreed, 30-60 days from invoice date.
+[observation] Delivery terms for Purchase Order PO-6120 specify buyer godown, with buyer to arrange transport.
+[observation] Line item 1 description in Purchase Order PO-6120 is MS angle 50x50x6.
+[observation] Line item 1 quantity in Purchase Order PO-6120 is 3000 units.
+[observation] Line item 1 rate in Purchase Order PO-6120 is INR 62.00 per unit.
+[observation] Line item 1 total amount in Purchase Order PO-6120 is INR 186,000.00.
+[observation] Prices on Purchase Order PO-6120 are the agreed prices, and any invoice priced above the PO requires a written price revision before payment.
+[observation] Purchase Order number is PO-6188.
+[observation] Buyer is Falcon Fabricators.
+[observation] Buyer Contact is Priya Nair.
+[observation] Item 1 description is MS plate 6mm.
+[observation] Item 1 quantity is 900.
+[observation] Item 1 rate is 78.50 INR.
+[observation] Item 1 amount is 70,650.00 INR.
+[observation] Prices on the PO are the agreed prices, and any invoice priced above the PO needs a written price revision before payment.
+[observation] Purchase Order number is PO-6602.
+[observation] Buyer is Lakshmi Traders.
+[observation] Contact person for the buyer is Kavitha R.
+[observation] Line item 1 description is Hand tools set.
+[observation] Line item 1 quantity is 100.
+[observation] Line item 1 rate is 1,250.00 INR.
+[observation] Line item 1 amount is 125,000.00 INR.
+[observation] Prices on the PO are agreed prices, and any invoice priced above the PO needs a written price revision before payment.
+[observation] Purchase Order number is PO-7712.
+[observation] Buyer is Everest Electricals.
+[observation] Contact person for the buyer is Anil Joshi.
+[observation] Line item 1 description is MCB 32A with quantity 300, rate INR 340.00, and amount INR 102,000.00.
+[observation] Line item 2 description is Distribution board 8-way with quantity 40, rate INR 2,650.00, and amount INR 106,000.00.
+[observation] Purchase Order PO-4501 issued by Jaya Engineering to Northwind Industrial Supplies Pvt Ltd for 500 units of Ball bearing 6205 at 210.00 INR per unit, totaling 105,000.00 INR.
+[observation] Purchase Order PO-4501 payment terms specify 30-60 days from invoice date as agreed.
+[observation] Purchase Order PO-4501 stipulates that any invoice priced above the PO rate requires a written price revision before payment.
+[observation] Purchase Order PO-4560 issued by Jaya Engineering to Northwind Industrial Supplies Pvt Ltd for 300 units of Ball bearing 6206 at 265.00 INR per unit, totaling 79,500.00 INR.
+[observation] Purchase Order PO-4560 payment terms specify 30-60 days from invoice date as agreed.
+[observation] Purchase Order PO-4560 stipulates that any invoice priced above the PO rate requires a written price revision before payment.
+[gap] Tax invoices corresponding to PO-4501 and PO-4560 are missing from the provided source documents.
+[gap] Goods Receipt Notes (GRN) delivery notes for PO-4501 and PO-4560 are missing from the provided source documents.
+[gap] Remittance Advice details for Jaya Engineering are missing from the provided source documents.
+[gap] Customer email dispute or payment claim records for Jaya Engineering are missing from the provided source documents.
+[gap] [Source 'PO-4501.md & PO-4560.md' not in document registry — claim discarded] Needs verification: Total potential order value across available POs for Jaya Engineering is 184,500.00 INR (PO-4501: 105,000.00 INR + PO-4560: 79,500.00 INR).
+[gap] [Source 'PO-4501.md & PO-4560.md' not in document registry — claim discarded] Needs verification: Task State Map Row for Jaya Engineering: invoice_number: 'UNKNOWN (Missing Tax Invoices)', customer_name: 'Jaya Engineering', po_number: 'PO-4501 & PO-4560', invoice_total: '184,500.00 INR (PO basis)'
+[observation] Purchase Order PO-5501 is issued by buyer Krishna Metals to supplier Northwind Industrial Supplies Pvt Ltd in 2026.
+[observation] Purchase Order PO-5501 payment terms are 30-60 days from invoice date.
+[observation] Purchase Order PO-5501 delivery terms specify buyer godown with buyer to arrange transport.
+[observation] Purchase Order PO-5501 stipulates that prices are agreed prices and any invoice priced above the PO requires a written price revision before payment.
+[gap] Tax invoices, GRNs, remittance advices, and customer emails for Krishna Metals under PO-5501 are not present in the provided source material.
+[analysis] Total billed amount for Krishna Metals under PO-5501 cannot be determined from the provided documents because no tax invoice has been provided.
+[analysis] Total documented payment received for Krishna Metals under PO-5501 is INR 0.00 because no remittance advice or bank statement is present in the source material.
+[analysis] Net outstanding balance for Krishna Metals under PO-5501 cannot be conclusively calculated as an exact invoice total and payment receipts are absent, though the PO baseline value is INR 204,000.00.
+[strategy] Recommended next action for Krishna Metals (PO-5501): Request missing tax invoices, GRNs, remittance advices, and email correspondence from internal records to complete the accounts receivable ledger.
+[observation] Purchase Order PO-6120 is issued to buyer Falcon Fabricators, contact Priya Nair, with supplier Northwind Industrial Supplies Pvt Ltd, dated 2026.
+[observation] PO-6120 specifies payment terms as 30-60 days from invoice date and delivery at buyer godown with buyer arranging transport.
+[observation] PO-6120 explicitly states that prices are agreed prices and any invoice priced above the PO needs written price revision before payment.
+[observation] Purchase Order PO-6188 is issued to buyer Falcon Fabricators, contact Priya Nair, with supplier Northwind Industrial Supplies Pvt Ltd, dated 2026.
+[observation] PO-6188 specifies payment terms as 30-60 days from invoice date and delivery at buyer godown with buyer arranging transport.
+[observation] PO-6188 explicitly states that prices are agreed prices and any invoice priced above the PO needs written price revision before payment.
+[observation] Purchase Order PO-6602 is issued to buyer Lakshmi Traders, contact Kavitha R, with supplier Northwind Industrial Supplies Pvt Ltd, dated 2026.
+[observation] PO-6602 specifies payment terms as 30-60 days from invoice date and delivery at buyer godown with buyer arranging transport.
+[observation] PO-6602 explicitly states that prices are agreed prices and any invoice priced above the PO needs written price revision before payment.
+[gap] No tax invoices, goods receipt notes, remittance advices, or customer email files for PO-6120, PO-6188, or PO-6602 were provided in the source material beyond the PO files.
+[strategy] This plan applies a rigorous accounts receivable reconciliation and evidence-based collections framework. It combines document-level data extraction (PO terms, Tax Invoice totals, GRN adjustments, Remittance Advices) with arithmetic reconciliation to determine net outstanding and disputed amounts per invoice. Finally, it synthesizes customer-level balances to produce a prioriti
+[strategy] COMPLETENESS CRITERION: Every invoice found in the quarter's documents is accounted for with an invoice total, received amount, outstanding balance, and dispute status.
+[strategy] COMPLETENESS CRITERION: Every financial figure cited has a concrete document source cited (e.g., REM-9004, PO-8811, specific Invoice/GRN).
+[strategy] COMPLETENESS CRITERION: Disputed amounts are clearly categorized by reason (shortages, damage, pricing errors) and supported by document evidence.
+[strategy] COMPLETENESS CRITERION: No customer email statement is treated as valid proof of cash payment without accompanying Remittance Advice/financial proof.
+[strategy] COMPLETENESS CRITERION: A finalized customer worklist is produced, strictly prioritized by money recoverable now.
+[strategy] COMPLETENESS CRITERION: A concise, professional draft follow-up email is provided for each customer on the worklist.
+[strategy] COMPLETENESS CRITERION: All unresolvable discrepancies or missing proof are explicitly cataloged as open questions.
+[observation] Purchase Order identifier is PO-7788.
+[observation] Buyer Contact is Anil Joshi.
+[observation] Line item 1 Description: MCB 63A.
+[observation] Line item 1 Quantity: 150.
+[observation] Line item 1 Rate: 520.00 INR.
+[observation] Line item 1 Amount: 78,000.00 INR.
+[observation] Purchase Order number is PO-8811.
+[observation] Buyer is Ganga Chemicals.
+[observation] Buyer Contact is Vikram Rao.
+[observation] Line item 1 description is Caustic soda flakes 25kg.
+[observation] Line item 1 quantity is 120.
+[observation] Line item 1 rate is 1,180.00 INR.
+[calculation] Line item 1 amount is 141,600.00 INR.
+[observation] Prices on PO-8811 are the agreed prices, and any invoice priced above this PO needs a written price revision before payment.
+[observation] Purchase Order number is PO-8845.
+[observation] Contact person for the buyer is Vikram Rao.
+[observation] Delivery condition is Buyer godown, buyer to arrange transport.
+[observation] Line item 1 description: Soda ash light 25kg, Quantity: 80, Rate (INR): 980.00, Amount (INR): 78,400.00.
+[observation] Prices on this PO are the agreed prices. Any invoice priced above this PO needs a written price revision before payment.
+[observation] Document title is Remittance Advice REM-9001
+[observation] Sender/Buyer is Apex Auto Components
+[observation] Remittance Date is 2026-09-20
+[observation] Payment mode is NEFT
+[observation] Payment amount is INR 92,925.00
+[observation] Payment is applied against invoice number INV-2026-0101
+[observation] The remittance advice is noted as the buyer's own statement
+[observation] The seller's bank statement is designated as the authority on money actually received
+[observation] Document title is Remittance Advice REM-9002.
+[observation] Sender/buyer party name is Bluewave Retail.
+[observation] Remittance Advice date is 2026-10-30.
+[observation] Payment mode is RTGS.
+[observation] Remittance amount is INR 200,000.00.
+[observation] Remittance is applied against invoice number INV-2026-0103.
+[observation] The advice states it is the buyer's own statement, and the seller's bank statement is the authority on money actually received.
+[observation] Document identifier is Remittance Advice REM-9003.
+[observation] Sender/Paying entity is Deccan Polymers.
+[observation] Remittance date is 2026-11-05.
+[observation] Payment mode is NEFT.
+[observation] Payment amount is INR 150,000.00.
+[observation] Payment is applied against invoice number INV-2026-0107.
+[observation] The remittance advice is noted as the buyer's own statement, and the seller's bank statement is designated as the authority on money actually received.
+[observation] Document identifier is REM-9004.
+[observation] Document type is Remittance Advice.
+[observation] Sender/Buyer entity is Ganga Chemicals.
+[observation] Remittance date is 2026-11-18.
+[observation] Payment mode is UPI.
+[observation] Remittance total amount is INR 80,000.00.
+[observation] Payment is applied against invoice INV-2026-0113.
+[observation] The remittance advice is noted as the buyer's own statement.
+[observation] The seller's bank statement is designated as the authority on money actually received.
+[observation] Document identifier: Remittance Advice REM-9005
+[observation] Sender/Payer entity: Indigo Packaging
+[observation] Remittance date: 2026-11-25
+[observation] Remitted amount: INR 179,360.00
+[observation] Target invoice reference: INV-2026-0117
+[observation] Disclaimer stating the advice is the buyer's own statement and the seller's bank statement is the authority on money actually received
+[observation] Document title is Remittance Advice REM-9006.
+[observation] Sender/Buyer of the remittance is Jaya Engineering.
+[observation] Remittance Date is 2026-12-02.
+[observation] Remitted Amount is INR 50,000.00.
+[observation] Remittance is applied against invoice INV-2026-0119.
+[observation] Purchase Order PO-7788 issued by buyer Everest Electricals to supplier Northwind Industrial Supplies Pvt Ltd in 2026.
+[observation] PO-7788 payment terms are specified as 'As agreed, 30-60 days from invoice date', with delivery at buyer godown, buyer to arrange transport.
+[observation] PO-7788 line item 1: MCB 63A, Quantity 150, Rate 520.00 INR, Amount 78,000.00 INR.
+[observation] PO-7788 condition states prices on this PO are agreed prices, and any invoice priced above this PO needs a written price revision before payment.
+[observation] Purchase Order PO-8811 issued by buyer Ganga Chemicals to supplier Northwind Industrial Supplies Pvt Ltd in 2026.
+[observation] PO-8811 payment terms are specified as 'As agreed, 30-60 days from invoice date', with delivery at buyer godown, buyer to arrange transport.
+[observation] PO-8811 line item 1: Caustic soda flakes 25kg, Quantity 120, Rate 1,180.00 INR, Amount 141,600.00 INR.
+[observation] PO-8811 condition states prices on this PO are agreed prices, and any invoice priced above this PO needs a written price revision before payment.
+[observation] Purchase Order PO-8845 issued by buyer Ganga Chemicals to supplier Northwind Industrial Supplies Pvt Ltd in 2026.
+[observation] PO-8845 payment terms are specified as 'As agreed, 30-60 days from invoice date', with delivery at buyer godown, buyer to arrange transport.
+[observation] PO-8845 line item 1: Soda ash light 25kg, Quantity 80, Rate 980.00 INR, Amount 78,400.00 INR.
+[observation] PO-8845 condition states prices on this PO are agreed prices, and any invoice priced above this PO needs a written price revision before payment.
+[gap] Tax invoice numbers, exact billed totals, received amounts, outstanding balances, and related tax invoices are not present in the current source document batch (PO-7788.md, PO-8811.md, PO-8845.md).
+[observation] Remittance advice REM-9001 issued by Apex Auto Components on 2026-09-20 via NEFT for INR 92,925.00 applied against INV-2026-0101.
+[observation] Remittance advice REM-9002 issued by Bluewave Retail on 2026-10-30 via RTGS for INR 200,000.00 applied against INV-2026-0103.
+[observation] Remittance advice REM-9003 issued by Deccan Polymers on 2026-11-05 via NEFT for INR 150,000.00 applied against INV-2026-0107.
+[observation] Remittance advice REM-9004 issued by Ganga Chemicals on 2026-11-18 via UPI for INR 80,000.00 applied against INV-2026-0113.
+[observation] Remittance advice REM-9005 issued by Indigo Packaging on 2026-11-25 via RTGS for INR 179,360.00 applied against INV-2026-0117.
+[observation] Remittance advice REM-9006 issued by Jaya Engineering on 2026-12-02 via NEFT for INR 50,000.00 applied against INV-2026-0119.
+[analysis] All provided remittance advices explicitly include a standard disclaimer stating that the advice is the buyer's own statement and the seller's bank statement is the authority on money actually received.
+[gap] Tax invoices, purchase orders, goods receipt notes, and customer emails corresponding to REM-9001 through REM-9006 are not present in the provided source material.

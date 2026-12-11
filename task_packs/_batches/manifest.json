@@ -1,0 +1,91 @@
+[
+  {
+    "batch": "batch_01",
+    "documents": [
+      "EML-01.md",
+      "EML-02.md",
+      "EML-03.md",
+      "EML-04.md",
+      "EML-05.md",
+      "EML-06.md",
+      "GRN-3301.md",
+      "GRN-3302.md",
+      "GRN-3303.md",
+      "INV-2026-0101.md"
+    ]
+  },
+  {
+    "batch": "batch_02",
+    "documents": [
+      "INV-2026-0102.md",
+      "INV-2026-0103.md",
+      "INV-2026-0104.md",
+      "INV-2026-0105.md",
+      "INV-2026-0106.md",
+      "INV-2026-0107.md",
+      "INV-2026-0108.md",
+      "INV-2026-0109.md",
+      "INV-2026-0110.md",
+      "INV-2026-0111.md"
+    ]
+  },
+  {
+    "batch": "batch_03",
+    "documents": [
+      "INV-2026-0112.md",
+      "INV-2026-0113.md",
+      "INV-2026-0114.md",
+      "INV-2026-0115.md",
+      "INV-2026-0116.md",
+      "INV-2026-0117.md",
+      "INV-2026-0118.md",
+      "INV-2026-0119.md",
+      "INV-2026-0120.md",
+      "INV-2026-0121.md"
+    ]
+  },
+  {
+    "batch": "batch_04",
+    "documents": [
+      "INV-2026-0122.md",
+      "PO-1902.md",
+      "PO-1955.md",
+      "PO-2210.md",
+      "PO-2255.md",
+      "PO-3010.md",
+      "PO-3066.md",
+      "PO-3301.md",
+      "PO-3344.md",
+      "PO-4411.md"
+    ]
+  },
+  {
+    "batch": "batch_05",
+    "documents": [
+      "PO-4419.md",
+      "PO-4501.md",
+      "PO-4560.md",
+      "PO-5102.md",
+      "PO-5140.md",
+      "PO-5501.md",
+      "PO-6120.md",
+      "PO-6188.md",
+      "PO-6602.md",
+      "PO-7712.md"
+    ]
+  },
+  {
+    "batch": "batch_06",
+    "documents": [
+      "PO-7788.md",
+      "PO-8811.md",
+      "PO-8845.md",
+      "REM-9001.md",
+      "REM-9002.md",
+      "REM-9003.md",
+      "REM-9004.md",
+      "REM-9005.md",
+      "REM-9006.md"
+    ]
+  }
+]
